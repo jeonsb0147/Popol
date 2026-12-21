@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -50 240 370">
-  <g fill="none" stroke="#93C5FD" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M85 147 C93 45 110 -25 145 -35 C185 -48 218 -6 181 35 L145 70 C224 79 213 141 150 184"/>
-    <path d="M124 120 C120 216 108 292 57 295 C23 296 13 271 15 251"/>
-  </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 203.02 349.44">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #93c5fd;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 17px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="m78.74,192.91c8-102,25-172,60-182,40-13,73,29,36,70l-36,35c79,9,68,71,5,114"/>
+  <path class="cls-1" d="m117.74,165.91c-4,96-16,172-67,175-34,1-44-24-42-44"/>
 </svg>

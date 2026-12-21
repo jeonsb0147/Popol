@@ -5,6 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="custom.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -19,16 +21,16 @@
     <header>
       <ul>
         <li>
-          <a href="#">ABOUT ME</a>
+          <a href="#page02">ABOUT ME</a>
         </li>
         <li>
-          <a href="#">LOGO</a>
+          <a href="#page03">LOGO</a>
         </li>
         <li>
-          <a href="#">PROJECT</a>
+          <a href="#page04">PROJECT</a>
         </li>
         <li>
-          <a href="#">CONTACT</a>
+          <a href="#page09">CONTACT</a>
         </li>
       </ul>
     </header>
@@ -118,8 +120,12 @@
       <div class="wrap02">
         <div class="left">
           <h2>LOGO STORY</h2>
-          <div class="imgbox">
-            <img src="img/logo_blue.svg" alt="" />
+          <div class="logo-bg">
+            <svg viewBox="0 0 203.02 349.44">
+              <path class="logo-top" d="m78.74,192.91c8-102,25-172,60-182,40-13,73,29,36,70l-36,35c79,9,68,71,5,114" />
+              <path class="logo-bottom" d="m117.74,165.91c-4,96-16,172-67,175-34,1-44-24-42-44" />
+            </svg>
+            <!-- <img src="img/logo_blue.svg" alt="" /> -->
           </div>
         </div>
         <div class="right">
@@ -184,27 +190,35 @@
       <h2>MY PROJECT</h2>
       <ul>
         <li>
-          <h3>01. CLONE CODING</h3>
-          <p>• 클론 코딩 I (기아대책 MAJOR GIFT)</p>
-          <p>• 클론 코딩 II (한국관광공사)</p>
+          <a href="#page05">
+            <h3>01. CLONE CODING</h3>
+            <p>• 클론 코딩 I (기아대책 MAJOR GIFT)</p>
+            <p>• 클론 코딩 II (한국관광공사)</p>
+          </a>
         </li>
         <li>
-          <h3>03. JAVASCRIPT INTERACTIVE</h3>
-          <p>• HOMERUN GAME (숫자게임)</p>
-          <p>• 날씨 대시보드 (날씨 API)</p>
-          <p>• NOW ON SCREEN (영화 API)</p>
-          <p>• TO-DO LIST (To Do App)</p>
+          <a href="#page07">
+            <h3>03. JAVASCRIPT INTERACTIVE</h3>
+            <p>• HOMERUN GAME (숫자게임)</p>
+            <p>• 날씨 대시보드 (날씨 API)</p>
+            <p>• NOW ON SCREEN (영화 API)</p>
+            <p>• TO-DO LIST (To Do App)</p>
+          </a>
         </li>
         <li>
-          <h3>02. WEB PUBLISHING</h3>
-          <p>• 개인홈페이지 I</p>
-          <p>• 개인홈페이지 II</p>
-          <p>• 팀 협업 홈페이지 (DESSERT LAB)</p>
+          <a href="#page06">
+            <h3>02. WEB PUBLISHING</h3>
+            <p>• 개인홈페이지 I</p>
+            <p>• 개인홈페이지 II</p>
+            <p>• 팀 협업 홈페이지 (DESSERT LAB)</p>
+          </a>
         </li>
         <li>
-          <h3>04. GRAPHIC DESIGN</h3>
-          <p>• APP ICON & WALLPAPER 디자인</p>
-          <p>• 일러스트레이션</p>
+          <a href="#page08">
+            <h3>04. GRAPHIC DESIGN</h3>
+            <p>• APP ICON & WALLPAPER 디자인</p>
+            <p>• 일러스트레이션</p>
+          </a>
         </li>
       </ul>
     </div>
@@ -333,7 +347,7 @@
         </ul>
         <ul class="right">
           <li class="on">
-            <img class="thumbnail" src="img/page07_homerungame.JPG" alt="">
+            <img class="thumbnail" src="img/kto_thumbnail.png" alt="">
             <div class="plan">
               <p class="plan-title">HOMERUN GAME</p>
               <p class="s-title">01. 기획 의도</p>
@@ -424,11 +438,23 @@
       <ul class="ai">
         <li class="left">
           <p class="s-title">01. ILLUSTRATION</p>
-          <img class="main-img" src="" alt="">
+          <img class="main-img m-img01 on" src="" alt="">
+          <img class="main-img m-img02" src="" alt="">
+          <img class="main-img m-img03" src="" alt="">
+          <img class="main-img m-img04" src="" alt="">
+          <img class="main-img m-img05" src="" alt="">
+          <img class="main-img m-img06" src="" alt="">
         </li>
         <li class="right">
           <p class="s-title">POSTER ILLUSTRATION</p>
-          <p class="plan-title">제목과 제작의도</p>
+          <div class="title-box">
+            <p class="plan-title1 on">여수의 돌산대교</p>
+            <p class="plan-title2">달과 토끼</p>
+            <p class="plan-title3">서울 도심과 광화문</p>
+            <p class="plan-title4">여름날의 노을</p>
+            <p class="plan-title5">???</p>
+            <p class="plan-title6">맥그로우의 모험</p>
+          </div>
           <div class="line"></div>
           <ul class="small">
             <li><img src="" alt=""></li>
@@ -462,7 +488,27 @@
   <!----------------- page09 ---------------->
   <div id="page09">
     <div class="wrap">
-
+      <div class="top">
+        <div class="left">
+          <h2>차분하게 살피고,<br>단단하게 쌓아갑니다.</h2>
+          <p>꾸준한 배움과 세심한 구현으로 더 나은 웹을 만들어 가겠습니다</p>
+        </div>
+        <ul class="right">
+          <li>
+            <p class="s-title">E-mail</p>
+            <p class="detail">gktkd91@gmail.com</p>
+          </li>
+          <li>
+            <p class="s-title">Tel</p>
+            <p class="detail">010-6616-0147</p>
+          </li>
+        </ul>
+      </div>
+      <ul class="copy">
+        <li>© 2026 All rights reserved.</li>
+        <li class="top-btn"><a href="#page01">Back to Top ↑</a></li>
+      </ul>
+      <div class="w-mark">CONTACT</div>
     </div>
   </div>
 </body>
